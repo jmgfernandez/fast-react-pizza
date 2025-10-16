@@ -6,6 +6,7 @@ Live Demo [here](https://fast-react-pizza-jmgf.netlify.app/).
 
 ## Technologies Used
 
+- Frontend library - React
 - Build tool - Vite
 - Routing, Remote State Management - React Router
 - UI State Management - Redux
